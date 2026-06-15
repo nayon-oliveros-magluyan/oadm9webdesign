@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promotion | B. Office Administration</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color:#c5d6f0;
+        }
+        .fb-header {
+            background-color: #1877f2;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 16px;
+            color: white;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+        .fb-header-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .fb-logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .fb-search {
+            background-color: rgba(255,255,255,0.2);
+            border: none;
+            border-radius: 20px;
+            padding: 8px 12px;
+            color: white;
+            outline: none;
+        }
+        .fb-search::placeholder {
+            color: #e4e6eb;
+        }
+        .fb-header-right {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+        .fb-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255,255,255,0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 80px auto;
+            padding: 0 16px;
+        }
+        .create-post {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+            padding: 12px 16px;
+            margin-bottom: 16px;
+        }
+        .create-post-top {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .profile-pic-small {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-image: url('PROFILEAPRIL.jpg');
+            background-size: cover;
+            background-position: center;
+            border: 1px solid #ddd;
+        }
+        .create-input {
+            flex: 1;
+            background-color: #f0f2f5;
+            border-radius: 20px;
+            padding: 10px 15px;
+            color: #65676b;
+            cursor: pointer;
+        }
+        .post {
+            background-color: #72ddf7;
+            border-radius: 8px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+            margin-bottom: 16px;
+            overflow: hidden;
+        }
+        .post-header {
+            display: flex;
+            align-items: center;
+            padding: 12px 16px;
+        }
+        .post-info {
+            margin-left: 10px;
+        }
+        .post-name {
+            font-weight: 600;
+            font-size: 15px;
+            color: #1c1e21;
+        }
+        .post-time {
+            font-size: 13px;
+            color: #65676b;
+        }
+        .post-content {
+            padding: 0 16px 12px 16px;
+            font-size: 15px;
+            line-height: 1.6;
+            color: #1c1e21;
+        }
+        .post-image {
+            width: 100%;
+            max-height: 300px;
+            background-color: #e4e6eb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #65676b;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+        .post-actions {
+            display: flex;
+            justify-content: space-around;
+            border-top: 1px solid #e4e6eb;
+            padding: 8px;
+        }
+        .action-btn {
+            flex: 1;
+            text-align: center;
+            padding: 8px;
+            color: #65676b;
+            font-weight: 500;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .action-btn:hover {
+            background-color: #f0f2f5;
+        }
+    </style>
+</head>
+<body>
+        <div class="post">
+            <div class="post-header">
+                <div class="profile-pic-small"></div>
+                <div class="post-info">
+                    <div class="post-name">April Jean S. Oliveros</div>
+                    <div class="post-time">2 hrs · ★</div>
+                </div>
+            </div>
+            <div class="post-content">
+                <h3>🎓 My Course: Bachelor of Science in Office Administration</h3>
+                <br>
+                <p>
+                    The Bachelor of Science in Office Administration (BSOA) is a four-year degree program designed to equip students with knowledge and skills in office management, administrative support, and business operations.
+                </p>
+                <p>
+                    This course trains students to become competent professionals who can handle clerical works, record management, and communication tasks essential in any business or organization.
+                </p>
+            </div>
+            <div class="post-actions">
+                <div class="action-btn">👍 Like</div>
+                <div class="action-btn">💬 Comment</div>
+                <div class="action-btn">↪️ Share</div>
+            </div>
+        </div>
+
+        <!-- POST 2: TOPICS -->
+        <div class="post">
+            <div class="post-header">
+                <div class="profile-pic-small"></div>
+                <div class="post-info">
+                    <div class="post-name">April Jean S. Oliveros</div>
+                    <div class="post-time">1 hr · ★</div>
+                </div>
+            </div>
+            <div class="post-content">
+                <h3>📚 Topics in Office Administration</h3>
+                <br>
+                <p>
+                    In this course, we study various interesting and useful topics such as:
+                </p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>✅ Office Management and Supervision</li>
+                    <li>✅ Records Management and Filing Systems</li>
+                    <li>✅ Business Communication and Correspondence</li>
+                    <li>✅ Computer Applications and Keyboarding Skills</li>
+                    <li>✅ Event and Meeting Management</li>
+                    <li>✅ Professional Ethics and Human Relations</li>
+                    <li>✅ Shorthand and Transcription</li>
+                </ul>
+            </div>
+            <div class="post-actions">
+                <div class="action-btn">👍 Like</div>
+                <div class="action-btn">💬 Comment</div>
+                <div class="action-btn">↪️ Share</div>
+            </div>
+        </div>
+
+        <!-- POST 3: IMPORTANCE -->
+        <div class="post">
+            <div class="post-header">
+                <div class="profile-pic-small"></div>
+                <div class="post-info">
+                    <div class="post-name">April Jean S. Oliveros</div>
+                    <div class="post-time">45 mins · ★</div>
+                </div>
+            </div>
+            <div class="post-content">
+                <h3>⭐ Importance of Office Administration</h3>
+                <br>
+                <p>
+                    Office Administration plays a very important role in every company or organization because:
+                </p>
+                <p>
+                    🏢 <b>It keeps the office organized</b> – Proper arrangement of files and documents makes work faster and easier.<br><br>
+                    🤝 <b>It improves communication</b> – Good administration ensures clear flow of information between employees and management.<br><br>
+                    ⏱️ <b>It saves time and effort</b> – With good planning and organization, work becomes efficient and productive.<br><br>
+                    📈 <b>It contributes to business success</b> – An organized office leads to smooth operations and happy clients.
+                </p>
+            </div>
+            <div class="post-actions">
+                <div class="action-btn">👍 Like</div>
+                <div class="action-btn">💬 Comment</div>
+                <div class="action-btn">↪️ Share</div>
+            </div>
+        </div>
+
+        <!-- POST 4: CAREER -->
+        <div class="post">
+            <div class="post-header">
+                <div class="profile-pic-small"></div>
+                <div class="post-info">
+                    <div class="post-name">April Jean S. Oliveros</div>
+                    <div class="post-time">Just now · ★</div>
+                </div>
+            </div>
+            <div class="post-content">
+                <h3>💼 Career Opportunities</h3>
+                <br>
+                <p>
+                    Graduates of Bachelor of Science in Office Administration can work in various fields such as:
+                </p>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>💻 Administrative Assistant / Office Staff</li>
+                    <li>📝 Secretary / Executive Secretary</li>
+                    <li>📂 Records Clerk / File Manager</li>
+                    <li>📞 Receptionist / Front Desk Officer</li>
+                    <li>📋 Office Supervisor / Manager</li>
+                    <li>📊 Data Encoder / Document Controller</li>
+                    <li>🏦 Bank Teller / Customer Service Representative</li>
+                </ul>
+                <br>
+                <p>
+                    This course opens many doors for employment in private companies, government agencies, schools, and even international organizations!
+                </p>
+            </div>
+            <div class="post-actions">
+                <div class="action-btn">👍 Like</div>
+                <div class="action-btn">💬 Comment</div>
+                <div class="action-btn">↪️ Share</div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

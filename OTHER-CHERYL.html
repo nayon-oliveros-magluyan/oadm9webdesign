@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educational Background & Contact - Cheryl Seguiente Nayon</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: white;
+            padding: 16px 0;
+        }
+        .post-card {
+            max-width: 800px;
+            margin: 16px auto;
+            background-color: pink; /* Pink background for every card */
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+        .card-profile-pic {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-image: url('profilecheryl.png');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-name {
+            font-weight: bold;
+            font-size: 16px;
+            color: #1c1e21;
+        }
+        .card-time {
+            font-size: 12px;
+            color: #606770;
+            margin-top: 2px;
+        }
+        .card-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #1c1e21;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .info-section {
+            margin-bottom: 12px;
+            padding-left: 20px;
+            position: relative;
+        }
+        .info-section::before {
+            content: "•";
+            position: absolute;
+            left: 8px;
+            color: #166fe5;
+            font-weight: bold;
+        }
+        .info-heading {
+            font-weight: 600;
+            color: #166fe5;
+            font-size: 15px;
+            margin-bottom: 4px;
+        }
+        .info-text {
+            font-size: 15px;
+            color: #1c1e21;
+            line-height: 1.6;
+            margin-bottom: 4px;
+        }
+        .info-list {
+            list-style: none;
+            padding-left: 20px;
+        }
+        .info-list li {
+            font-size: 15px;
+            color: #1c1e21;
+            line-height: 1.8;
+            position: relative;
+        }
+        .info-list li::before {
+            content: "•";
+            position: absolute;
+            left: -15px;
+            color: #166fe5;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 15px;
+            color: #1c1e21;
+            margin-bottom: 8px;
+        }
+        .contact-item a {
+            color: #166fe5;
+            text-decoration: none;
+        }
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+        .post-stats {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #606770;
+            padding: 8px 0;
+            border-top: 1px solid #dadde1;
+            border-bottom: 1px solid #dadde1;
+            margin: 12px 0;
+        }
+        .post-actions {
+            display: flex;
+            justify-content: space-around;
+        }
+        .action-btn {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: transparent;
+            border: none;
+            font-size: 14px;
+            color: #606770;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        .action-btn:hover {
+            background-color: #f2f3f5;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Post 1: Educational Background -->
+    <div class="post-card">
+        <div class="card-header">
+            <div class="card-profile-pic"></div>
+            <div>
+                <div class="card-name">CHERYL S. NAYON</div>
+                <div class="card-time">1 day ago • 📍 Sibalom, Antique</div>
+            </div>
+        </div>
+
+        <h2 class="card-title">🎓 Educational Background</h2>
+
+        <div>
+            <div class="info-heading">🏫 Elementary School</div>
+            <div class="info-text">Inabasan Elementary School</div>
+            <div class="info-text">Inabasan, Sibalom, Antique</div>
+            <div class="info-text">Graduated: 2019</div>
+            <div class="info-text">Honors: Valedictorian</div>
+        <br>
+            <div class="info-heading">🏫 High School</div>
+            <div class="info-text">Egaña National High School</div>
+            <div class="info-text">Egaña, Sibalom, Antique</div>
+            <div class="info-text">Graduated: 2021</div>
+            <div class="info-text">Honors: With Honors</div>
+            <br>
+            <div class="info-text">Wright Technological College of Antique Inc. - Main Campus</div>
+            <div class="info-text">Lotila St., District 3, Sibalom, Antique</div>
+            <div class="info-text">Graduated: 2024</div>
+            <div class="info-text">Honors: With High Honors</div>
+        <br>
+            <div class="info-heading">🏫 College</div>
+            <div class="info-text">University of Antique - Main Campus</div>
+            <div class="info-text">Mayor Santiago A. Lotilla Street, District I, Sibalom, Antique</div>
+            <div class="info-text">Course: Bachelor of Science in Office Administration</div>
+            <div class="info-text">Year Level: 2nd Year</div>
+            <div class="info-text">Status: Current</div>
+        </div>
+
+        <div class="post-stats">
+            <span>187 Likes</span>
+            <span>54 Comments • 18 Shares</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn">👍 Reaction</button>
+            <button class="action-btn">💬 Comment</button>
+            <button class="action-btn">🔗 Share</button>
+        </div>
+    </div>
+
+
+    <!-- Post 2: Awards & Achievements -->
+    <div class="post-card">
+        <div class="card-header">
+            <div class="card-profile-pic"></div>
+            <div>
+                <div class="card-name">CHERYL S. NAYON</div>
+                <div class="card-time">2 days ago • 📍 Sibalom, Antique</div>
+            </div>
+        </div>
+
+        <h2 class="card-title">🏆Awards & Achievements</h2>
+
+        <ul class="info-list">
+            <li>Academic Excellence Awardee (2013 – 2024)</li>
+            <li>Dean’s Lister – University of Antique - Main Campus (2024–2025)</li>
+        </ul>
+
+        <div class="post-stats">
+            <span>123 Likes</span>
+            <span>56 Comments • 10 Shares</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn">👍 Reaction</button>
+            <button class="action-btn">💬 Comment</button>
+            <button class="action-btn">🔗 Share</button>
+        </div>
+    </div>
+
+
+    <!-- Post 3: Contact Information -->
+    <div class="post-card">
+        <div class="card-header">
+            <div class="card-profile-pic"></div>
+            <div>
+                <div class="card-name">CHERYL S. NAYON</div>
+                <div class="card-time">3 days ago • 📍Sibalom, Antique</div>
+            </div>
+        </div> 
+
+        <h2 class="card-title">📞Contact Information</h2>
+
+        <div>
+            <div class="contact-item">✉️Email:
+                <a href="mailto:cheryl.nayon@example.com">cheryl.nayon@example.com</a>
+            </div>
+            <div class="contact-item">📱 Mobile Number:
+                <span>+63 953 598 7605</span>
+            </div>
+            <div class="contact-item">🌐Social Media:</div>
+            <div class="contact-item" style="margin-left: 20px;"> Facebook:
+                <a href="https://facebook.com/cherylsnayon" target="_blank">facebook.com/cherylsnayon</a>
+            </div>
+            <div class="contact-item" style="margin-left: 20px;"> Instagram:
+                <a href="https://instagram.com/cheryl__nayon" target="_blank">instagram.com/cheryl__nayon</a>
+            </div>
+        </div>
+
+        <div class="post-stats">
+            <span>62 Likes</span>
+            <span>26 Comments • 8 Shares</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn">👍 Reaction</button>
+            <button class="action-btn">💬 Comment</button>
+            <button class="action-btn">🔗 Share</button>
+        </div>
+    </div>
+
+</body>
+</html>

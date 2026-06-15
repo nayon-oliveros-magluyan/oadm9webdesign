@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Cheryl Seguiente Nayon</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: pastel pink;
+            padding: 16px 0;
+        }
+
+        .post-card {
+            max-width: 800px;
+            margin: 16px auto;
+            background-color: pink;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+        .card-profile-pic {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-image: url('profilecheryl.png');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-name {
+            font-weight: bold;
+            font-size: 16px;
+            color: #1c1e21;
+        }
+        .card-time {
+            font-size: 12px;
+            color: #606770;
+            margin-top: 2px;
+        }
+        .card-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #1c1e21;
+            margin-bottom: 12px;
+        }
+        .info-text {
+            font-size: 15px;
+            color: #1c1e21;
+            line-height: 1.6;
+            margin-bottom: 16px;
+        }
+        .info-list {
+            list-style: none;
+            padding-left: 0;
+            margin-bottom: 16px;
+        }
+        .info-list li {
+            font-size: 15px;
+            color: #1c1e21;
+            line-height: 1.8;
+            padding-left: 16px;
+            position: relative;
+        }
+        .info-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #1c1e21;
+        }
+        /* Post Stats & Actions */
+        .post-stats {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #606770;
+            padding: 8px 0;
+            border-top: 1px solid #dadde1;
+            border-bottom: 1px solid #dadde1;
+            margin: 10px 0;
+        }
+        .post-actions {
+            display: flex;
+            justify-content: space-around;
+        }
+        .action-btn {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: transparent;
+            border: none;
+            font-size: 14px;
+            color: #606770;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        .action-btn:hover {
+            background-color: #f2f3f5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="post-card">
+        <div class="card-header">
+            <div class="card-profile-pic"></div>
+            <div>
+                <div class="card-name">CHERYL S. NAYON</div>
+                <div class="card-time">Just now • 📍Inabasan, Sibalom, Antique</div>
+            </div>
+        </div>
+
+        <h2 class="card-title">Short Introduction</h2>
+        <p class="info-text">
+            Hi! I'm Cheryl, a college student who values growth, hard work, and lifelong learning. I enjoy exploring new ideas, taking on challenges, and making the most of every opportunity.
+        </p>
+
+        <div class="post-stats">
+            <span>124 Likes</span>
+            <span>32 Comments • 11 Shares</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn">👍 Reaction</button>
+            <button class="action-btn">💬Comment</button>
+            <button class="action-btn">🔗Share</button>
+        </div>
+    </div>
+
+
+    <div class="post-card">
+        <div class="card-header">
+            <div class="card-profile-pic"></div>
+            <div>
+                <div class="card-name">CHERYL S. NAYON</div>
+                <div class="card-time">Yesterday at 4:12 PM • 📍Inabasan, Sibalom, Antique</div>
+            </div>
+        </div>
+
+        <h2 class="card-title">Personal Background</h2>
+        <p class="info-text">
+            I am Cheryl Nayon from Inabasan, Sibalom, Antique. As the eldest child in my family and the first to pursue higher education, I have learned the values of responsibility, perseverance, and hard work. My experiences have shaped me into a determined individual who strives to achieve personal and academic goals while continuously learning and growing.
+        </p>
+
+        <div class="post-stats">
+            <span>256 Likes</span>
+            <span>47 Comments • 19 Shares</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn">👍Reaction</button>
+            <button class="action-btn">💬 Comment</button>
+            <button class="action-btn">🔗Share</button>
+        </div>
+    </div>
+
+
+    <div class="post-card">
+        <div class="card-header">
+            <div class="card-profile-pic"></div>
+            <div>
+                <div class="card-name">CHERYL S. NAYON</div>
+                <div class="card-time">June 2, 2026 at 1:45 PM •📍Inabasan, Sibalom, Antique</div>
+            </div>
+        </div>
+
+        <h2 class="card-title">Hobbies and Interests</h2>
+        <ul class="info-list">
+            <li>Reading books and articles</li>
+            <li>Listening to music</li>
+            <li>Watching movies and series</li>
+            <li>Exploring new ideas and learning opportunities</li>
+            <li>Spending time with family and friends</li>
+            <li>Browsing the internet and social media</li>
+            <li>Organizing tasks and planning activities</li>
+            <li>Enjoying outdoor walks and recreational activities</li>
+        </ul>
+
+        <div class="post-stats">
+            <span>312 Likes</span>
+            <span>59 Comments • 24 Shares</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn">👍Reaction</button>
+            <button class="action-btn">💬Comment</button>
+            <button class="action-btn">🔗Share</button>
+        </div>
+    </div>
+
+
+    <div class="post-card">
+        <div class="card-header">
+            <div class="card-profile-pic"></div>
+            <div>
+                <div class="card-name">CHERYL S. NAYON</div>
+                <div class="card-time">June 1, 2026 at 9:20 AM •📍Inabasan, Sibalom, Antique</div>
+            </div>
+        </div>
+
+        <h2 class="card-title">Skills and Talents</h2>
+        <ul class="info-list">
+            <li>Communication Skills</li>
+            <li>Organization and Time Management</li>
+            <li>Leadership and Teamwork</li>
+            <li>Problem-Solving</li>
+            <li>Adaptability and Flexibility</li>
+            <li>Attention to Detail</li>
+            <li>Creativity</li>
+            <li>Public Speaking</li>
+            <li>Critical Thinking</li>
+        </ul>
+
+        <div class="post-stats">
+            <span>405 Likes</span>
+            <span>72 Comments • 31 Shares</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn">👍Reaction</button>
+            <button class="action-btn">💬Comment</button>
+            <button class="action-btn">🔗Share</button>
+        </div>
+    </div>
+
+    <div class="post-card">
+        <div class="card-header">
+            <div class="card-profile-pic"></div>
+            <div>
+                <div class="card-name">CHERYL S. NAYON</div>
+                <div class="card-time">May 30, 2026 at 6:05 PM •📍Inabasan, Sibalom, Antique</div>
+            </div>
+        </div>
+
+        <h2 class="card-title">Career Goals</h2>
+        <p class="info-text">
+            My career goal is to build a successful and meaningful career where I can apply my knowledge, skills, and experiences to contribute positively to an organization. I aim to continuously improve my abilities, gain professional growth, and become a competent and responsible professional while making a positive impact on others.
+        </p>
+
+        <div class="post-stats">
+            <span>521 Likes</span>
+            <span>94 Comments • 42 Shares</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn">👍Reaction</button>
+            <button class="action-btn">💬Comment</button>
+            <button class="action-btn">🔗Share</button>
+        </div>
+    </div>
+
+</body>
+</html>

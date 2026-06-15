@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photos & Videos - Cheryl Seguiente Nayon</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica', Arial, sans-serif;
+        }
+        body {
+            background-color: #ffffff;
+            padding: 20px 0;
+        }
+        .post-card {
+            max-width: 680px;
+            margin: 20px auto;
+            background-color: pink;
+            border-radius: 8px;
+            padding: 16px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+        .card-profile-pic {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-image: url('profilecheryl.png');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-name {
+            font-weight: bold;
+            font-size: 16px;
+            color: #1c1e21;
+        }
+        .card-time {
+            font-size: 12px;
+            color: #606770;
+            margin-top: 2px;
+        }
+        .card-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #1c1e21;
+            margin-bottom: 12px;
+        
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 2fr);
+            gap: 4px;
+            margin: 12px 0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .photo-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.25s ease;
+        }
+        .photo-item img:hover {
+            transform: scale(1.03);
+        }
+        .photo-caption {
+            padding: 10px;
+            font-size: 15px;
+            color: #1c1e21;
+            text-align: center;
+            font-weight: 500;
+        }
+        .post-stats {
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+            color: #606770;
+            padding: 10px 0;
+            border-top: 1px solid #dadde1;
+            border-bottom: 1px solid #dadde1;
+            margin: 10px 0;
+        }
+        .post-actions {
+            display: flex;
+            justify-content: space-around;
+            padding-top: 8px;
+        }
+        .action-btn {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: transparent;
+            border: none;
+            font-size: 15px;
+            color: #606770;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: background 0.2s ease;
+        }
+        .action-btn:hover {
+            background-color: #f2f3f5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="post-card">
+    <div class="card-header">
+        <div class="card-profile-pic"></div>
+        <div>
+            <div class="card-name">CHERYL S. NAYON</div>
+            <div class="card-time">2 weeks ago · Sibalom, Antique</div>
+        </div>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="photo-item">
+            <img src="cheryl1.jpg" alt="Myself">
+        </div>
+        <div class="photo-item">
+            <img src="cheryl2.jpg" alt="myself">
+        </div>
+        <div class="photo-item">
+            <img src="cheryl4.jpg" alt="Myself">
+        </div>
+         <div class="photo-item">
+            <img src="cheryl3.jpg" alt="Myself">
+        </div>
+        <div class="photo-item">
+            <img src="cheryl5.jpg" alt="Myself">
+            <div class="photo-caption"><h2><b>Myself</b></h2>
+        </div>
+    </div>
+        <div class="photo-item">
+            <img src="cheryl6.jpeg" alt="Myself">
+        </div>
+    </div>
+    <div class="post-stats">
+        <span>368 Likes</span>
+        <span>76 Comments · 68 Shares</span>
+    </div>
+
+    <div class="post-actions">
+        <button class="action-btn">👍 Reaction</button>
+        <button class="action-btn">💬 Comment</button>
+        <button class="action-btn">🔗 Share</button>
+    </div>
+</div>
+
+     <div class="post-card">
+    <div class="card-header">
+        <div class="card-profile-pic"></div>
+        <div>
+            <div class="card-name">CHERYL S. NAYON</div>
+            <div class="card-time">3 weeks ago · Sibalom, Antique</div>
+        </div>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="photo-item">
+            <img src="cherylfamily1.jpg" alt="Myself">
+        </div>
+        <div class="photo-item">
+            <img src="cherylfamily2.jpg" alt="myself">
+        </div>
+        <div class="photo-item">
+            <img src="cherylfamily3.jpg" alt="Myself">
+        </div>
+         <div class="photo-item">
+            <img src="cherylfamily4.jpg" alt="Myself">
+        </div>
+        <div class="photo-item">
+            <img src="cherylfamily8.jpg" alt="Myself">
+            <div class="photo-caption"><h2><b>Family</b></h2>
+        </div>
+    </div>
+        <div class="photo-item">
+            <img src="cherylfamily6.jpg" alt="Myself">
+        </div>
+    </div>
+    <div class="post-stats">
+        <span>300 Likes</span>
+        <span>67 Comments · 45 Shares</span>
+    </div>
+
+    <div class="post-actions">
+        <button class="action-btn">👍 Reaction</button>
+        <button class="action-btn">💬 Comment</button>
+        <button class="action-btn">🔗 Share</button>
+    </div>
+</div>
+
+     <div class="post-card">
+    <div class="card-header">
+        <div class="card-profile-pic"></div>
+        <div>
+            <div class="card-name">CHERYL S. NAYON</div>
+            <div class="card-time">4 weeks ago · Sibalom, Antique</div>
+        </div>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="photo-item">
+            <img src="cherylachievement1.jpg" alt="Myself">
+        </div>
+        <div class="photo-item">
+            <img src="cherylachievement2.jpg" alt="myself">
+        </div>
+        <div class="photo-item">
+            <img src="cherylachievement3.jpg" alt="Myself">
+        </div>
+         <div class="photo-item">
+            <img src="cherylachievement4.jpeg" alt="Myself">
+        </div>
+        <div class="photo-item">
+            <img src="cherylachievement7.jpeg" alt="Myself">
+            <div class="photo-caption"><h2><b>Achivement</b></h2>
+        </div>
+    </div>
+        <div class="photo-item">
+            <img src="cherylachievement6.jpg" alt="Myself">
+        </div>
+    </div>
+    <div class="post-stats">
+        <span>368 Likes</span>
+        <span>76 Comments · 68 Shares</span>
+    </div>
+
+    <div class="post-actions">
+        <button class="action-btn">👍 Reaction</button>
+        <button class="action-btn">💬 Comment</button>
+        <button class="action-btn">🔗 Share</button>
+    </div>
+</div>
+
+     <div class="post-card">
+    <div class="card-header">
+        <div class="card-profile-pic"></div>
+        <div>
+            <div class="card-name">CHERYL S. NAYON</div>
+            <div class="card-time">4 weeks ago · Sibalom, Antique</div>
+        </div>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="photo-item">
+            <img src="cherylschool1.jpeg" alt="School">
+        </div>
+        <div class="photo-item">
+            <img src="cherylschool2.jpeg" alt="School">
+        </div>
+        <div class="photo-item">
+            <img src="cherylschool4.jpeg" alt="School">
+        </div>
+         <div class="photo-item">
+            <img src="cherylschool3.jpeg" alt="School">
+        </div>
+        <div class="photo-item">
+            <img src="cherylschool5.jpg" alt="School">
+            <div class="photo-caption"><h2><b>School</b></h2>
+        </div>
+    </div>
+        <div class="photo-item">
+            <img src="cherylschool6.jpg" alt="School">
+        </div>
+    </div>
+    <div class="post-stats">
+        <span>300 Likes</span>
+        <span>75 Comments · 48 Shares</span>
+    </div>
+
+    <div class="post-actions">
+        <button class="action-btn">👍 Reaction</button>
+        <button class="action-btn">💬 Comment</button>
+        <button class="action-btn">🔗 Share</button>
+    </div>
+</div>
+
+ <div class="post-card">
+    <div class="card-header">
+        <div class="card-profile-pic"></div>
+        <div>
+            <div class="card-name">CHERYL S. NAYON</div>
+            <div class="card-time">2 weeks ago · Sibalom, Antique</div>
+        </div>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="photo-item">
+            <img src="cherylactivity1.jpg" alt="Activity">
+        </div>
+        <div class="photo-item">
+            <img src="cherylactivity2.jpeg" alt="Activity">
+        </div>
+        <div class="photo-item">
+            <img src="cherylactivity4.jpeg" alt="Activity">
+        </div>
+         <div class="photo-item">
+            <img src="cherylactivity3.jpeg" alt="Activity">
+        </div>
+        <div class="photo-item">
+            <img src="cherylactivity5.jpeg" alt="Activity">
+            <div class="photo-caption"><h2><b>Activity</b></h2>
+        </div>
+    </div>
+        <div class="photo-item">
+            <img src="cherylactivity6.jpeg" alt="Activity">
+        </div>
+    </div>
+    <div class="post-stats">
+        <span>268 Likes</span>
+        <span>56 Comments · 38 Shares</span>
+    </div>
+
+    <div class="post-actions">
+        <button class="action-btn">👍 Reaction</button>
+        <button class="action-btn">💬 Comment</button>
+        <button class="action-btn">🔗 Share</button>
+    </div>
+</div>
+
+     <div class="post-card">
+    <div class="card-header">
+        <div class="card-profile-pic"></div>
+        <div>
+            <div class="card-name">CHERYL S. NAYON</div>
+            <div class="card-time">2 weeks ago · Sibalom, Antique</div>
+        </div>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="photo-item">
+            <img src="cheryltravel1.jpg" alt="travel">
+        </div>
+        <div class="photo-item">
+            <img src="cheryltravel2.jpg" alt="travel">
+        </div>
+        <div class="photo-item">
+            <img src="cheryltravel4.jpg" alt="travel">
+        </div>
+         <div class="photo-item">
+            <img src="cheryltravel3.jpg" alt="travel">
+        </div>
+        <div class="photo-item">
+            <img src="cheryltravel5.jpg" alt="travel">
+            <div class="photo-caption"><h2><b>Travel</b></h2>
+        </div>
+    </div>
+        <div class="photo-item">
+            <img src="cheryltravel6.jpg" alt="travel">
+        </div>
+    </div>
+    <div class="post-stats">
+        <span>348 Likes</span>
+        <span>70 Comments · 65 Shares</span>
+    </div>
+
+    <div class="post-actions">
+        <button class="action-btn">👍 Reaction</button>
+        <button class="action-btn">💬 Comment</button>
+        <button class="action-btn">🔗 Share</button>
+    </div>
+</div>
+
+     <div class="post-card">
+    <div class="card-header">
+        <div class="card-profile-pic"></div>
+        <div>
+            <div class="card-name">CHERYL S. NAYON</div>
+            <div class="card-time">2 weeks ago · Sibalom, Antique</div>
+        </div>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="photo-item">
+            <img src="cherylsteno1.jpg" alt="Steno">
+        </div>
+        <div class="photo-item">
+            <img src="cherylsteno2.jpg" alt="Steno">
+        </div>
+        <div class="photo-item">
+            <img src="cherylsteno4.jpg" alt="Steno">
+        </div>
+         <div class="photo-item">
+            <img src="cherylsteno3.jpg" alt="Steno">
+        </div>
+        <div class="photo-item">
+            <img src="cherylsteno5.jpg" alt="Steno">
+            <div class="photo-caption"><h2><b>Steno</b></h2>
+        </div>
+    </div>
+        <div class="photo-item">
+            <img src="cherylsteno6.jpg" alt="Steno">
+        </div>
+    </div>
+    <div class="post-stats">
+        <span>368 Likes</span>
+        <span>76 Comments · 68 Shares</span>
+    </div>
+
+    <div class="post-actions">
+        <button class="action-btn">👍 Reaction</button>
+        <button class="action-btn">💬 Comment</button>
+        <button class="action-btn">🔗 Share</button>
+    </div>
+</div>
+
+     <div class="post-card">
+    <div class="card-header">
+        <div class="card-profile-pic"></div>
+        <div>
+            <div class="card-name">CHERYL S. NAYON</div>
+            <div class="card-time">2 weeks ago · Sibalom, Antique</div>
+        </div>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="photo-item">
+            <img src="cherylcontest1.jpg" alt="Steno">
+        </div>
+        <div class="photo-item">
+            <img src="cherylcontest2.jpeg" alt="Steno">
+        </div>
+        <div class="photo-item">
+            <img src="cherylcontest4.jpeg" alt="Steno">
+        </div>
+         <div class="photo-item">
+            <img src="cherylcontest3.jpeg" alt="Steno">
+        </div>
+        <div class="photo-item">
+            <img src="cherylcontest5.jpeg" alt="Steno">
+            <div class="photo-caption"><h2><b>Contest</b></h2>
+        </div>
+    </div>
+        <div class="photo-item">
+            <img src="cherylcontest6.jpeg" alt="Steno">
+        </div>
+    </div>
+    <div class="post-stats">
+        <span>368 Likes</span>
+        <span>76 Comments · 68 Shares</span>
+    </div>
+
+    <div class="post-actions">
+        <button class="action-btn">👍 Reaction</button>
+        <button class="action-btn">💬 Comment</button>
+        <button class="action-btn">🔗 Share</button>
+    </div>
+</div>
+
+     <div class="post-card">
+    <div class="card-header">
+        <div class="card-profile-pic"></div>
+        <div>
+            <div class="card-name">CHERYL S. NAYON</div>
+            <div class="card-time">2 weeks ago · Sibalom, Antique</div>
+        </div>
+    </div>
+
+    <div class="gallery-grid">
+        <div class="photo-item">
+            <img src="cherylfriend1.jpg" alt="Friend">
+        </div>
+        <div class="photo-item">
+            <img src="cherylfriend2.jpg" alt="Friend">
+        </div>
+        <div class="photo-item">
+            <img src="cherylfriend2.jpeg" alt="Friend">
+        </div>
+         <div class="photo-item">
+            <img src="cherylfriend3.jpeg" alt="Friend">
+        </div>
+        <div class="photo-item">
+            <img src="cherylfriend4.jpeg" alt="Friend">
+            <div class="photo-caption"><h2><b>Friend</b></h2>
+        </div>
+    </div>
+        <div class="photo-item">
+            <img src="cherylfriend5.jpeg" alt="Friend">
+        </div>
+    </div>
+    <div class="post-stats">
+        <span>368 Likes</span>
+        <span>76 Comments · 68 Shares</span>
+    </div>
+
+    <div class="post-actions">
+        <button class="action-btn">👍 Reaction</button>
+        <button class="action-btn">💬 Comment</button>
+        <button class="action-btn">🔗 Share</button>
+    </div>
+</div>
+
+</body>
+</html>

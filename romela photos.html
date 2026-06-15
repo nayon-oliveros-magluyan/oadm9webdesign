@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photos & Videos - ROMELA MAGLUYAN</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: #BE93D4;
+            padding: 16px 0;
+        }
+/
+        .post-card {
+            max-width: 800px;
+            margin: 16px auto;
+            background-color: #BE93D4;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+        .card-profile-pic {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-image: url('03.jpeg');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-name {
+            font-weight: bold;
+            font-size: 16px;
+            color: #BE93D4;
+        }
+        .card-time {
+            font-size: 12px;
+            color: #606770;
+            margin-top: 2px;
+        }
+        .card-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #BE93D4;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .video-container {
+            width: 100%;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: #f0f2f5;
+        }
+        .video-container video {
+            width: 100%;
+            height: 100;
+            display: block;
+        }
+        .video-caption {
+            padding: 12px 15px;
+            font-size: 15px;
+            color: #1c1e21;
+            background-color: #ffffff;
+            border-top: 1px solid #eee;
+        }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .photo-item {
+            background-color: #BE93D4;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            transition: transform 0.2s ease;
+        }
+        .photo-item:hover {
+            transform: translateY(-3px);
+        }
+        .photo-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+        .photo-caption {
+            padding: 12px 15px;
+            font-size: 15px;
+            color: #1c1e21;
+            border-top: 1px solid #eee;
+            text-align: center;
+            font-weight: 500;
+        }
+        .post-stats {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #606770;
+            padding: 8px 0;
+            border-top: 1px solid #dadde1;
+            border-bottom: 1px solid #dadde1;
+            margin: 20px 0 12px;
+        }
+        .post-actions {
+            display: flex;
+            justify-content: space-around;
+        }
+        .action-btn {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: transparent;
+            border: none;
+            font-size: 14px;
+            color: #606770;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        .action-btn:hover {
+            background-color: #f2f3f5;
+        }
+    </style>
+</head>
+<body>
+    <div class="post-card">
+        <div class="card-header">
+            <div class="card-profile-pic"></div>
+            <div>
+                <div class="card-name">ROMELA MAGLUYAN</div>
+                <div class="card-time">2 weeks ago •📍 Bugasong, Antique</div>
+            </div>
+        </div>
+
+        
+        <div class="gallery-grid">
+    
+            <div class="photo-item">
+                <img src="01.jpg" alt="Cuz">
+                <div class="photo-caption">Myself</div>
+            </div>
+
+            <div class="photo-item">
+                <img src="02.jpg" alt="Mirror">
+                <div class="photo-caption">Myself</div>
+            </div>
+
+            <div class="photo-item">
+                <img src="03.jpg" alt="Apple">
+                <div class="photo-caption">Myself</div>
+            </div>
+
+            <div class="photo-item">
+                <img src="04.jpg" alt="Gym">
+                <div class="photo-caption">Gym</div>
+            </div>
+
+            <div class="photo-item">
+                <img src="05.jpg" alt="Myself">
+                <div class="photo-caption">Myself</div>
+            </div>
+
+            <div class="photo-item">
+                <img src="06.jpg" alt="Friends">
+                <div class="photo-caption">Myself</div>
+            </div>
+        </div>
+
+
+        <div class="post-actions">
+            <button class="action-btn">👍 Reaction</button>
+            <button class="action-btn">💬 Comment</button>
+            <button class="action-btn">🔗 Share</button>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Facebook Log In</title>
+</head>
+<body style="margin: 0; font-family: Helvetica, Arial, sans-serif; background-color: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh;">
+
+    <div style="background-color: #ffffff; padding: 60px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); width: 150%; max-width: 400px; text-align: center;">
+        <h2 style="color: #1c1e21; margin-bottom: 20px; font-size: 24px;">Sign In to Facebook</h2>
+        
+        <form action="#" method="POST">
+            <input type="email" placeholder="Email address or phone number" required 
+                   style="width: 100%; padding: 14px; margin-bottom: 12px; border: 1px solid #dddfe2; border-radius: 6px; font-size: 16px; box-sizing: border-box;">
+            
+            <input type="password" placeholder="Password" required 
+                   style="width: 100%; padding: 14px; margin-bottom: 16px; border: 1px solid #dddfe2; border-radius: 6px; font-size: 16px; box-sizing: border-box;">
+            
+            <button type="submit" 
+                    style="width: 100%; padding: 14px; background-color: #007bff; color: white; border: none; border-radius: 6px; font-size: 18px; font-weight: bold; cursor: pointer;">
+                Log In
+            </button>
+        </form>
+
+        <h4 style="text-align: center; margin: 12px 0;">
+            <a href="#" style="color: #007bff; text-decoration: none;">Forgot password?</a>
+        </h4>
+
+        <hr style="border: 0; border-top: 1px solid #dadde1; margin: 20px 0;">
+
+        <a href="facebook-signup.html" 
+           style="display: inline-block; padding: 12px 20px; background-color: #28a745; color: white; text-decoration: none; border-radius: 6px; font-size: 16px; font-weight: bold;">
+            Create new account
+        </a>
+    </div>
+
+    <script>
+       
+        function login() {
+            let username = document.getElementById("username").value.trim();
+            let password = document.getElementById("password").value.trim();
+
+            if(username === "cheryl@gmail.com" && password === "09876") {
+                window.location.href = "ABOUTME-CHERY.html";
+            } 
+            else if(username === "april@gmail.welcomePage" && password === "123456") {
+                window.location.href = "aboutmeAPPLE.html";
+            }
+             if(username === "romela@gmail.com" && password === "102030") {
+                window.location.href = "about me romela.html";
+            }
+            else{
+                alert("Invalid username or password");
+            }
+        }
+
+        function showForm(formId) {
+            document.getElementById('welcomePage').classList.add('hidden');
+            document.getElementById(formId).classList.remove('hidden');
+        }
+        function hideForm() {
+            document.getElementById('welcomePage').classList.remove('hidden');
+            document.getElementById('loginForm').classList.add('hidden');
+            document.getElementById('signupForm').classList.add('hidden');
+        }
+        function loginWithGoogle() { alert("Google login works!"); }
+        function loginWithFacebook() { alert("Facebook login works!"); }
+        function signUp() { alert("✅ Account created! Click Login."); hideForm(); }
+    </script>
+</body>
+</html
+
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Office Administration - Cheryl Seguiente Nayon</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: #ffffff;
+            padding: 16px 0;
+        }
+
+        .post-card {
+            max-width: 800px;
+            margin: 16px auto;
+            background-color: pink;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+        .card-profile-pic {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-image: url('profilecheryl.png');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-name {
+            font-weight: bold;
+            font-size: 16px;
+            color: #1c1e21;
+        }
+        .card-time {
+            font-size: 12px;
+            color: #606770;
+            margin-top: 2px;
+        }
+        .card-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #1c1e21;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .info-section {
+            margin-bottom: 12px;
+            padding-left: 20px;
+            position: relative;
+        }
+        .info-section::before {
+            content: "•";
+            position: absolute;
+            left: 8px;
+            color: #166fe5;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        .info-heading {
+            font-weight: 600;
+            color: #166fe5;
+            font-size: 15px;
+            margin-bottom: 6px;
+        }
+        .info-text {
+            font-size: 15px;
+            color: #1c1e21;
+            line-height: 1.6;
+            margin-bottom: 4px;
+        }
+        .info-list {
+            list-style: none;
+            padding-left: 20px;
+            margin: 8px 0 12px;
+        }
+        .info-list li {
+            font-size: 15px;
+            color: #1c1e21;
+            line-height: 1.8;
+            position: relative;
+        }
+        .info-list li::before {
+            content: "•";
+            position: absolute;
+            left: -15px;
+            color: #166fe5;
+        }
+        .highlight-text {
+            color: #166fe5;
+            font-weight: 500;
+        }
+       
+        .post-stats {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #606770;
+            padding: 8px 0;
+            border-top: 1px solid #dadde1;
+            border-bottom: 1px solid #dadde1;
+            margin: 12px 0;
+        }
+        .post-actions {
+            display: flex;
+            justify-content: space-around;
+        }
+        .action-btn {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: transparent;
+            border: none;
+            font-size: 14px;
+            color: #606770;
+            padding: 8px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        .action-btn:hover {
+            background-color: #f2f3f5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="post-card">
+        <div class="card-header">
+            <div class="card-profile-pic"></div>
+            <div>
+                <div class="card-name">CHERYL S. NAYON</div>
+                <div class="card-time">4 days ago •📍 Sibalom, Antique</div>
+            </div>
+        </div>
+
+        <h2 class="card-title">📚Bachelor of Science in Office Administration</h2>
+
+        <div>
+            <div class="info-text">
+                I am currently pursuing <span class="highlight-text">Bachelor of Science in Office Administration (BSOA)</span> at the University of Antique - Main Campus. This course is designed to equip students with the knowledge, skills, and competencies required to manage office operations, handle administrative tasks, and support the smooth flow of business activities in any organization.
+                <br>
+            </div>
+            <div class="info-text">
+                It focuses on developing proficiency in business communication, document management, office procedures, computer applications, and organizational leadership — making it a vital program for those aiming to work in professional office environments.
+            </div>
+        </div>
+
+        <div class="post-stats">
+            <span>192 Likes</span>
+            <span>48 Comments • 15 Shares</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn">👍 Reaction</button>
+            <button class="action-btn">💬 Comment</button>
+            <button class="action-btn">🔗 Share</button>
+        </div>
+    </div>
+
+    <div class="post-card">
+        <div class="card-header">
+            <div class="card-profile-pic"></div>
+            <div>
+                <div class="card-name">CHERYL S. NAYON</div>
+                <div class="card-time">5 days ago •📍 Sibalom, Antique</div>
+            </div>
+        </div>
+
+        <h2 class="card-title">📝 Office Administration Topics</h2>
+
+        <div>
+            <div class="info-text">
+                The course covers a wide range of essential and practical topics that prepare students for real-world office work:
+            </div>
+            <ul class="info-list">
+                <li>Business Communication & Correspondence</li>
+                <li>Office Management & Procedures</li>
+                <li>Records Management & Filing Systems</li>
+                <li>Computer Applications & Office Productivity Tools</li>
+                <li>Business Law & Ethics</li>
+                <li>Human Resource Administration</li>
+                <li>Financial Management & Basic Accounting</li>
+                <li>Event & Meeting Management</li>
+                <li>Public Relations & Customer Service</li>
+                <li>Office Technology & Automation</li>
+                <li> Wrriting and Tyrping Stenography</li>
+            </ul>
+            <div class="info-text">
+                Each subject combines theory and hands-on practice to ensure students are fully capable of handling modern office demands.
+            </div>
+        </div>
+
+        <div class="post-stats">
+            <span>195 Likes</span>
+            <span>57 Comments • 20 Shares</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn">👍 Reaction</button>
+            <button class="action-btn">💬 Comment</button>
+            <button class="action-btn">🔗 Share</button>
+        </div>
+    </div>
+
+    <div class="post-card">
+        <div class="card-header">
+            <div class="card-profile-pic"></div>
+            <div>
+                <div class="card-name">CHERYL S. NAYON</div>
+                <div class="card-time">6 days ago •📍 Sibalom, Antique</div>
+            </div>
+        </div>
+
+        <h2 class="card-title">💡 Importance of Office Administration</h2>
+
+        <div>
+            <div class="info-text">
+                Office Administration is the backbone of every successful organization — whether it’s a small business, government agency, corporation, or non-profit group. Here’s why it matters:
+            </div>
+            <ul class="info-list">
+                <li>Ensures smooth, organized, and efficient daily operations</li>
+                <li>Maintains accurate records, data, and information flow</li>
+                <li>Supports decision-making and management processes</li>
+                <li>Enhances productivity and workflow within the workplace</li>
+                <li>Builds professional communication and positive public image</li>
+                <li>Helps in planning, organizing, and coordinating office activities</li>
+                <li>Minimizes errors and ensures compliance with policies and regulations</li>
+            </ul>
+            <div class="info-text">
+                Without effective office administration, businesses would struggle to function, grow, or serve their clients well. It is the foundation of order and success.
+            </div>
+        </div>
+
+        <div class="post-stats">
+            <span>242 Likes</span>
+            <span>51 Comments • 24 Shares</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn">👍 Reaction</button>
+            <button class="action-btn">💬 Comment</button>
+            <button class="action-btn">🔗 Share</button>
+        </div>
+    </div>
+
+    <div class="post-card">
+        <div class="card-header">
+            <div class="card-profile-pic"></div>
+            <div>
+                <div class="card-name">CHERYL S. NAYON</div>
+                <div class="card-time">1 week ago • 📍Sibalom, Antique</div>
+            </div>
+        </div>
+
+        <h2 class="card-title">💼 Career Opportunities</h2>
+
+        <div>
+            <div class="info-text">
+                Graduates of Office Administration have excellent job prospects in almost every industry. Some of the most common and rewarding career paths include:
+            </div>
+            <ul class="info-list">
+                <li>Office Administrator / Office Manager</li>
+                <li>Administrative Assistant / Executive Assistant</li>
+                <li>Records Management Officer</li>
+                <li>Human Resource Assistant / Staff</li>
+                <li>Front Desk Officer / Receptionist</li>
+                <li>Data Encoder / Document Controller</l>
+                <li>Secretary / Personal Assistant</li>
+                <li>Customer Service Representative / Officer</li>
+                <li>Administrative Support Specialist</li>
+                <li>Business Center Supervisor</li>
+            </ul>
+            <div class="info-text">
+                This course also opens doors to government service, corporate offices, educational institutions, banks, hospitals, and private companies — offering stable employment and opportunities for career advancement.
+            </div>
+        </div>
+
+        <div class="post-stats">
+            <span>178 Likes</span>
+            <span>37 Comments • 19 Shares</span>
+        </div>
+        <div class="post-actions">
+            <button class="action-btn">👍 Reaction</button>
+            <button class="action-btn">💬 Comment</button>
+            <button class="action-btn">🔗 Share</button>
+        </div>
+    </div>
+
+</body>
+</html>

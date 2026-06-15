@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APRIL JEAN SAMSONA OLIVEROS - Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Helvetica, Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #f0f2f5;
+        }
+        
+        .top-header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #ddd;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 16px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .facebook-logo {
+            color: #166fe5;
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+        .header-right {
+            display: flex;
+            gap: 12px;
+        }
+        .header-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: none;
+            background-color: #f0f2f5;
+            color: #1c1e21;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        .header-icon:hover {
+            background-color: #e4e6e9;
+        }
+        
+        .profile-cover-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+        .cover-photo {
+            width: 100%;
+            height: 250px;
+            background-image: url('PROFILEApril.jpg');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        
+        .cover-camera {
+            position: absolute;
+            bottom: 15px;
+            right: 15px;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: #1c1e21;
+        }
+        .profile-info-wrapper {
+            display: flex;
+            align-items: flex-end;
+            padding: 0 20px;
+            margin-top: -60px;
+            position: relative;
+        }
+        .profile-picture-container {
+            position: relative;
+        }
+        .profile-picture {
+            width: 168px;
+            height: 168px;
+            border-radius: 50%;
+            border: 4px solid #ffffff;
+            background-image: url('PROFILEAPril.jpg');
+            background-size: cover;
+            background-position: center;
+            background-color: #ccd0d5;
+        }
+        
+        .profile-camera {
+            position: absolute;
+            bottom: 8px;
+            right: 8px;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            color: #1c1e21;
+        }
+        .profile-details {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+        .profile-name {
+            font-size: 22px;
+            font-weight: bold;
+            color: #1c1e21;
+            margin-bottom: 4px;
+        }
+        .profile-stats {
+            font-size: 15px;
+            color: #606770;
+        }
+        .welcome-message {
+            padding: 0 20px 8px;
+            font-size: 16px;
+            color: #1c1e21;
+        }
+        .course-section {
+            padding: 0 20px 15px;
+            font-size: 15px;
+            color: #606770;
+            font-weight: 500;
+          
+        }
+        .add-story-btn {
+            background-color: #166fe5;
+            color: #ffffff;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .add-story-btn:hover {
+            background-color: #155bc0;
+        }
+        .edit-profile-btn {
+            background-color: #e4e6eb;
+            color: #1c1e21;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .edit-profile-btn:hover {
+            background-color: #d8dadf;
+        }
+        .nav-tabs-container {
+            padding: 15px 20px;
+            display: flex;
+            gap: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        .nav-tab {
+            flex: 1;
+            padding: 10px 12px;
+            background-color: #f5f6f7;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+            color: #1c1e21;
+            font-weight: 500;
+            text-align: center;
+            transition: background-color 0.2s;
+        }
+        .nav-tab:hover {
+            background-color: #e4e6eb;
+        }
+        .content-area {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            min-height: 200px;
+        }
+        .break-line {
+            height: 1px;
+            background-color: #ddd;
+            margin: 0;
+        }
+
+        .content-block {
+            width: 100%;
+            padding: 20px;
+            max-height: 0;
+            opacity: 0;
+            transform: translateY(15px);
+            transition: all 0.5s ease;
+            overflow: hidden;
+            display: none;
+            border-top: none;
+        }
+
+        #about:target,
+        #others:target,
+        #office:target,
+        #photos:target {
+            max-height: 9999px;
+            opacity: 1;
+            transform: translateY(0);
+            display: block;
+        }
+
+        .content-block iframe {
+            width: 100%;
+            height: 600px;
+            border: none;
+            background: transparent;
+         .logout-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: none;
+            background-color: #f02849;
+            color: #ffffff !important;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .logout-btn:hover {
+            background-color: #d11a3a;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="header-left">
+            <span class="facebook-logo">facebook</span>
+        </div>
+        <div class="header-right">
+            <button class="header-icon">+</button>
+            <button class="header-icon">🔍</button>
+            <button class="header-icon">☰</button>
+             <a href="index.html" class="logout-btn">🔓</a>
+        </div>
+    </header>
+
+    <div class="profile-cover-container">
+        <div class="cover-photo">
+            <div class="cover-camera">📸</div>
+        </div>
+
+        <div class="profile-info-wrapper">
+            <div class="profile-picture-container">
+                <div class="profile-picture">
+                    <div class="profile-camera">📸</div>
+                </div>
+            </div>
+            <div class="profile-details">
+                <h5 class="profile-name">APRIL JEAN S. OLIVEROS</h5>
+                <p class="profile-stats">1870 followers • 100 post</p>
+            </div>
+        </div>
+
+        <p class="welcome-message"><i>Welcome to my page</i></p>
+        <p class="course-section"><b>BSOA 2A</b></p>
+        
+        <div class="action-buttons">
+            <button class="add-story-btn">+ Add to Story</button>
+            <button class="edit-profile-btn">🖊️ Edit Profile</button>
+        </div>
+        
+        <div class="nav-tabs-container">
+            <a href="#about" class="nav-tab">About Me</a>
+            <a href="#others" class="nav-tab">Others</a>
+            <a href="#office" class="nav-tab">Office Administration</a>
+            <a href="#photos" class="nav-tab">Photos</a>
+        </div>
+    </div>
+
+    <div class="content-area">
+        <div class="break-line"></div>
+
+        <div id="about" class="content-block">
+            <iframe src="aboutmeAPPLE.html"></iframe>
+        </div>
+
+    
+        <div id="others" class="content-block">
+            <iframe src="EDUCATIONAPRIL.html"></iframe>
+        </div>
+
+
+        <div id="office" class="content-block">
+            <iframe src="Officeadministrationapple.html"></iframe>
+        </div>
+
+        <div id="photos" class="content-block">
+            <iframe src="PHOTOSAPPLE.html"></iframe>
+        </div>
+    </div>
+
+</body>
+</html>
